@@ -1,0 +1,11 @@
+[
+  {
+    "id": "user-admin-001",
+    "name": "Admin User",
+    "email": "admin@foodapp.com",
+    "password": "$2a$10$g925fFhKQXAUZIfmcxxONuF7zE70GSY0cHGALbf4YtsTBmphJmw8K",
+    "role": "admin",
+    "phone": "+971501234567",
+    "address": "Dubai Marina, UAE"
+  }
+]
